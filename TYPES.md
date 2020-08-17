@@ -1,11 +1,11 @@
 # *TYPES*: Object
 Contains types that are supported by the CustomShaderMaterial constructor. 
 ``` lang-js
+const normal = TYPES.BASIC;
+const normal = TYPES.PHYSICAL;
 const normal = TYPES.NORMAL;
+const normal = TYPES.PHONE;
+const normal = TYPES.LAMBERT;
+const normal = TYPES.TOON;
 ```
-| Options | Type | Description |
-| ------ | ------ | ------ |
-| baseMaterial | String | The type of base material to extend. Must be one from exported TYPES object. |
-| vShader | Array<String> | Index 0 must be the code to be injected within main as a String. Index 1, the code to be injected outside main, i.e. Functions, uniforms, varyings and global variables. |
-| uniforms | Array<Object> | An Array of objects containing custom uniforms to be passed to the shader. |
-| options | Object | An Object describing various [ShaderMaterial](https://threejs.org/docs/index.html#api/en/materials/ShaderMaterial) specific options. |
+
