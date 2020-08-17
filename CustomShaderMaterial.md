@@ -1,7 +1,4 @@
-# THREE-CustomShaderMaterial
-This library offers one class that needs to be instantiated with appropriate options.
-
-### *CustomShaderMaterial*: Class
+# *CustomShaderMaterial*: Class
 Creates an instance of CustomShaderMaterial.
 ``` lang-js
 const CSM = new CustomShaderMaterial({...options});
