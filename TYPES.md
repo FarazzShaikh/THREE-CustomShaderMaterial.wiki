@@ -1,4 +1,4 @@
-### *TYPES*: Object
+# *TYPES*: Object
 Contains types that are supported by the CustomShaderMaterial constructor. 
 ``` lang-js
 const normal = TYPES.NORMAL;
