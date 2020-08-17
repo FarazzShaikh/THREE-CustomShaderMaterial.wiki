@@ -1,11 +1,11 @@
 # *TYPES*: Object
 Contains types that are supported by the CustomShaderMaterial constructor. 
 ``` lang-js
-const normal = TYPES.BASIC;
-const normal = TYPES.PHYSICAL;
+const basic = TYPES.BASIC;
+const physical = TYPES.PHYSICAL;
 const normal = TYPES.NORMAL;
-const normal = TYPES.PHONE;
-const normal = TYPES.LAMBERT;
-const normal = TYPES.TOON;
+const phong = TYPES.PHONG;
+const lambert = TYPES.LAMBERT;
+const toon = TYPES.TOON;
 ```
 
